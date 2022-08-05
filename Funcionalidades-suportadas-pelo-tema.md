@@ -4,7 +4,7 @@ O tema Draft suporta as funcionalidades abaixo:
 * Kit de Produtos
 * Botão para adiciona a Lista de Desejo no produto
 * Lista de desejos - Todas as páginas
-* Afiliados
+* Afiliados - Todas as páginas
 * Variação Simples
 * Variação Dupla
 * Produto Sob Consulta
@@ -19,3 +19,14 @@ O tema Draft suporta as funcionalidades abaixo:
 * Comparação de Produtos
 * Promoção em Lote com Imagem e sem
 * Redes Sociais AddThis
+* Abas do produto
+* A pagina inicial possui:
+	* Banner Slide
+	* 2 Vitrines
+	* Marcas Slide
+	* Depoimentos
+	* Notícias
+	* Banner Baixo do tipo container
+	* Palavras mais buscadas
+	* Banner Rodapé do tipo full
+	* Cadastro de email no rodapé
