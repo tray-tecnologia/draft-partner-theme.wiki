@@ -20,6 +20,7 @@ O tema Draft suporta as funcionalidades abaixo:
 * Promoção em Lote com Imagem e sem
 * Redes Sociais AddThis
 * Abas do produto
+* Filtro na página de categorias
 * A pagina inicial possui:
 	* Banner Slide
 	* 2 Vitrines
